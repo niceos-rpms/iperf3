@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "iperf-3.21.tar.gz",
+      "gost12": "a1304eb006a80ee224400190d9185d476e438c683274ec3c81cab2cb3124a9a2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "iperf-3.21.tar.gz",
+      "remote_url": "https://github.com/esnet/iperf/archive/3.21/iperf-3.21.tar.gz",
+      "sha256": "dd289b6700d3bc33eda7fa3ce6db217d6ca42239edbcb2e7f152bf7bf5c8a5aa",
+      "size": 711039,
+      "token": "https://github.com/esnet/iperf/archive/3.21/iperf-3.21.tar.gz",
+      "wanted": "iperf-3.21.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "iperf3",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.21-1",
+    "name": "iperf3",
+    "release": "1",
+    "version": "3.21"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "iperf3.spec",
+    "gost12": "6cc17a9da130d6e33fc95ab2b5ca877b45d35816b4886bf626bfbfb1e54ba92b",
+    "preprocessed_sha256": "3e18f87906f05705adceeac4980423800366513fc8b40150e63e33d520ba7d97",
+    "sha256": "086d6d8d544c3046ef077a03e4cdfa2beda989c2c78e08b202f4920699081066"
+  }
+}

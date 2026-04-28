@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/esnet/iperf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause-LBNL AND MIT AND dtoa AND BSD-3-Clause AND NCSA AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "iperf3",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "iperf3"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.21-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "086d6d8d544c3046ef077a03e4cdfa2beda989c2c78e08b202f4920699081066"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2da02a7b6741e7470ccfa4f8c680b8f8ed5c00c67855b089f12aa8d9b5f46014"
+        }
+      ],
+      "purl": "pkg:rpm/iperf3@3.21-1",
+      "type": "library",
+      "version": "3.21-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dd289b6700d3bc33eda7fa3ce6db217d6ca42239edbcb2e7f152bf7bf5c8a5aa"
+        }
+      ],
+      "name": "iperf-3.21.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/esnet/iperf/archive/3.21/iperf-3.21.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "iperf-3.21.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/esnet/iperf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause-LBNL AND MIT AND dtoa AND BSD-3-Clause AND NCSA AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "iperf3",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "iperf3"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.21-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "086d6d8d544c3046ef077a03e4cdfa2beda989c2c78e08b202f4920699081066"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2da02a7b6741e7470ccfa4f8c680b8f8ed5c00c67855b089f12aa8d9b5f46014"
+        }
+      ],
+      "purl": "pkg:rpm/iperf3@3.21-1",
+      "type": "library",
+      "version": "3.21-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

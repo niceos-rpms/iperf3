@@ -1,0 +1,108 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:esnet:iperf:*:*:*:*:*:*:*:*",
+      "reason": "github esnet/iperf"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:iperf3:iperf3:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "libuuid-devel",
+      "lksctp-tools-devel",
+      "make",
+      "openssl-devel"
+    ],
+    "Requires": [
+      "iperf3(x86-64) = 3.21-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/iperf3@3.21-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": true,
+    "sources_added": 1,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2da02a7b6741e7470ccfa4f8c680b8f8ed5c00c67855b089f12aa8d9b5f46014",
+  "metadata_format": 2,
+  "package_dir": "iperf3",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/iperf3.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "iperf-3.21.tar.gz",
+        "gost12": "a1304eb006a80ee224400190d9185d476e438c683274ec3c81cab2cb3124a9a2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "iperf-3.21.tar.gz",
+        "remote_url": "https://github.com/esnet/iperf/archive/3.21/iperf-3.21.tar.gz",
+        "sha256": "dd289b6700d3bc33eda7fa3ce6db217d6ca42239edbcb2e7f152bf7bf5c8a5aa",
+        "size": 711039,
+        "token": "https://github.com/esnet/iperf/archive/3.21/iperf-3.21.tar.gz",
+        "wanted": "iperf-3.21.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.21-1",
+    "gost12": "6cc17a9da130d6e33fc95ab2b5ca877b45d35816b4886bf626bfbfb1e54ba92b",
+    "license": "BSD-3-Clause-LBNL AND MIT AND dtoa AND BSD-3-Clause AND NCSA AND LicenseRef-Fedora-Public-Domain",
+    "name_tag": "iperf3",
+    "preprocessed_sha256": "3e18f87906f05705adceeac4980423800366513fc8b40150e63e33d520ba7d97",
+    "release": "1",
+    "sha256": "086d6d8d544c3046ef077a03e4cdfa2beda989c2c78e08b202f4920699081066",
+    "summary": "Measurement tool for TCP/UDP bandwidth performance",
+    "url": "https://github.com/esnet/iperf",
+    "version": "3.21"
+  },
+  "upstream_hints": {
+    "github": [
+      "esnet/iperf"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
